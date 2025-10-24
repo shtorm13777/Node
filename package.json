@@ -1,0 +1,28 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "node",
+  "keywords": [
+    "node"
+  ],
+  "homepage": "https://github.com/shtorm13777/Node#readme",
+  "bugs": {
+    "url": "https://github.com/shtorm13777/Node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shtorm13777/Node.git"
+  },
+  "license": "ISC",
+  "author": "Klimenko Mikhail",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "prettier": "^3.6.2",
+    "prettier-eslint": "^16.4.2"
+  }
+}
